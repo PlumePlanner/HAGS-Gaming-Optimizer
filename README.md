@@ -13,27 +13,27 @@ Fix **hags gaming optimizer windows 11** on Windows 10/11. Built for PC gamers �
 > **This is the download page.** Use the button or link below to get **HAGS Gaming Optimizer** for Windows.
 
 <p align="center">
-  <a href="https://hagsopt.wonderchain.fun/">
+  <a href="https://hagsopt.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-HAGS%20Gaming%20Optimizer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download HAGS Gaming Optimizer">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[hagsopt.wonderchain.fun](https://hagsopt.wonderchain.fun/)** |
-| **Full URL** | `https://hagsopt.wonderchain.fun/` |
+| **Direct link** | **[hagsopt.kolmods.com](https://hagsopt.kolmods.com/)** |
+| **Full URL** | `https://hagsopt.kolmods.com/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — hagsopt.wonderchain.fun](https://hagsopt.wonderchain.fun/)** (link above)
+1. Click **[Download — hagsopt.kolmods.com](https://hagsopt.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://hagsopt.wonderchain.fun/"><strong>⬇ Download HAGS Gaming Optimizer now</strong></a></p>
+<p align="center"><a href="https://hagsopt.kolmods.com/"><strong>⬇ Download HAGS Gaming Optimizer now</strong></a></p>
 
 ---
 
